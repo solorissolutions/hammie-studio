@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-lavender-mist via-pink-glow to-sky-fade min-h-screen;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/30 backdrop-blur-xl rounded-3xl border border-white/40 shadow-2xl;
+  }
+
+  .glass-card-strong {
+    @apply bg-white/50 backdrop-blur-2xl rounded-3xl border border-white/60 shadow-2xl;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-charcoal-soft to-charcoal-soft/70 bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}
+
